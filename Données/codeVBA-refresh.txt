@@ -1,0 +1,3 @@
+Sub actualiser()
+ThisWorkbook.RefreshAll
+End Sub
